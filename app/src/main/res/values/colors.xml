@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surfaceBg">#F5F5F5</color>
+    <color name="zaviraStroke">#73B9F6</color>
+    <color name="zaviraBlue">#2979FF</color>
+    <color name="zaviraBlueLight">#5393FF</color>
+
+    <color name="textPrimary">#1B1B1B</color>
+    <color name="textSecondary">#6B7280</color>
+    <color name="white">#FFFFFF</color>
+</resources>

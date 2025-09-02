@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app_gradient"
+    android:fillViewport="true"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header: degradado azul para que el texto blanco se lea bien -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:background="@drawable/bg_button_blue"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sección 1 de 4"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"
+                android:alpha="0.9"
+                android:gravity="end"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Experiencia Concreta"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                android:textSize="22sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Evalúa tu preferencia por el aprendizaje a través de experiencias directas"
+                android:textColor="@android:color/white"
+                android:alpha="0.9"
+                android:textSize="13sp"/>
+        </LinearLayout>
+
+        <!-- ===== Tarjeta Pregunta 1 ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_chip_asimilador"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="DICERNIMIENTO"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Procedo por eliminación, trato de distinguir cuidadosamente los elementos más pertinentes. "
+                android:textColor="@color/textPrimary"
+                android:textSize="16sp" />
+
+            <RadioGroup
+                android:id="@+id/rgQ1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp">
+
+                <RadioButton style="@style/OptionChip" android:text="1\nMenos"/>
+                <RadioButton style="@style/OptionChip" android:text="2\nPoco"/>
+                <RadioButton style="@style/OptionChip" android:text="3\nMucho"/>
+                <RadioButton style="@style/OptionChip" android:text="4\nMás"/>
+            </RadioGroup>
+        </LinearLayout>
+
+        <!-- ===== Tarjeta Pregunta 2 ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_chip_asimilador"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="RECEPTIVAMENTE"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Estoy concentrado plenamente en lo que sucede y disponible para recoger la mayor cantidad de elementos posible."
+                android:textColor="@color/textPrimary"
+                android:textSize="16sp" />
+
+            <RadioGroup
+                android:id="@+id/rgQ2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp">
+
+                <RadioButton style="@style/OptionChip" android:text="1\nMenos"/>
+                <RadioButton style="@style/OptionChip" android:text="2\nPoco"/>
+                <RadioButton style="@style/OptionChip" android:text="3\nMucho"/>
+                <RadioButton style="@style/OptionChip" android:text="4\nMás"/>
+            </RadioGroup>
+        </LinearLayout>
+
+        <!-- ===== Tarjeta Pregunta 3 ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_chip_asimilador"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="SINTIENDO"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Pongo atención a lo que siento espontáneamente y a lo que soy dentro de la situación."
+                android:textColor="@color/textPrimary"
+                android:textSize="16sp" />
+
+            <RadioGroup
+                android:id="@+id/rgQ3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp">
+
+                <RadioButton style="@style/OptionChip" android:text="1\nMenos"/>
+                <RadioButton style="@style/OptionChip" android:text="2\nPoco"/>
+                <RadioButton style="@style/OptionChip" android:text="3\nMucho"/>
+                <RadioButton style="@style/OptionChip" android:text="4\nMás"/>
+            </RadioGroup>
+        </LinearLayout>
+
+        <!-- ===== Tarjeta Pregunta 4 ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_chip_asimilador"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="ACEPTANDO"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Acepto la situación tal cual se presenta, admito incondicionalmente la realidad, parto de los hechos tal como son."
+                android:textColor="@color/textPrimary"
+                android:textSize="16sp" />
+
+            <RadioGroup
+                android:id="@+id/rgQ4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp">
+
+                <RadioButton style="@style/OptionChip" android:text="1\nMenos"/>
+                <RadioButton style="@style/OptionChip" android:text="2\nPoco"/>
+                <RadioButton style="@style/OptionChip" android:text="3\nMucho"/>
+                <RadioButton style="@style/OptionChip" android:text="4\nMás"/>
+            </RadioGroup>
+        </LinearLayout>
+
+        <!-- ===== Tarjeta Pregunta 5 ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_chip_asimilador"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="INTUITIVAMENTE"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Me fío a lo que surge espontáneamente de mi intuición, antes que recurrir al razonamiento lógico (inducción, deducción, comparación, etc.)"
+                android:textColor="@color/textPrimary"
+                android:textSize="16sp" />
+
+            <RadioGroup
+                android:id="@+id/rgQ5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp">
+
+                <RadioButton style="@style/OptionChip" android:text="1\nMenos"/>
+                <RadioButton style="@style/OptionChip" android:text="2\nPoco"/>
+                <RadioButton style="@style/OptionChip" android:text="3\nMucho"/>
+                <RadioButton style="@style/OptionChip" android:text="4\nMás"/>
+            </RadioGroup>
+        </LinearLayout>
+
+        <!-- ===== Tarjeta Pregunta 6 ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_chip_asimilador"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="ABSTRACTO"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Tengo tendencia a referirme más, a los principios y conocimientos adquiridos antes que detenerme a analizar los hechos o las evidencias de la realidad."
+                android:textColor="@color/textPrimary"
+                android:textSize="16sp" />
+
+            <RadioGroup
+                android:id="@+id/rgQ6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp">
+
+                <RadioButton style="@style/OptionChip" android:text="1\nMenos"/>
+                <RadioButton style="@style/OptionChip" android:text="2\nPoco"/>
+                <RadioButton style="@style/OptionChip" android:text="3\nMucho"/>
+                <RadioButton style="@style/OptionChip" android:text="4\nMás"/>
+            </RadioGroup>
+        </LinearLayout>
+
+        <!-- ===== Tarjeta Pregunta 7 ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_chip_asimilador"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="ORIENTADO HACIA EL PRESENTE"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Tengo en cuenta antes que nada, lo que sucede en el momento presente, antes que concentrarme sobre algo que ha sucedido antes o que sucederá después."
+                android:textColor="@color/textPrimary"
+                android:textSize="16sp" />
+
+            <RadioGroup
+                android:id="@+id/rgQ7"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp">
+
+                <RadioButton style="@style/OptionChip" android:text="1\nMenos"/>
+                <RadioButton style="@style/OptionChip" android:text="2\nPoco"/>
+                <RadioButton style="@style/OptionChip" android:text="3\nMucho"/>
+                <RadioButton style="@style/OptionChip" android:text="4\nMás"/>
+            </RadioGroup>
+        </LinearLayout>
+
+        <!-- ===== Tarjeta Pregunta 8 ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_chip_asimilador"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="APRENDIENDO MÁS DE LA EXPERIENCIA"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Me refiero principalmente al conjunto de mis experiencias vividas, o a lo que otros han encontrado."
+                android:textColor="@color/textPrimary"
+                android:textSize="16sp" />
+
+            <RadioGroup
+                android:id="@+id/rgQ8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp">
+
+                <RadioButton style="@style/OptionChip" android:text="1\nMenos"/>
+                <RadioButton style="@style/OptionChip" android:text="2\nPoco"/>
+                <RadioButton style="@style/OptionChip" android:text="3\nMucho"/>
+                <RadioButton style="@style/OptionChip" android:text="4\nMás"/>
+            </RadioGroup>
+        </LinearLayout>
+
+        <!-- ===== Tarjeta Pregunta 9 ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_chip_asimilador"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="AFECTIVAMENTE"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Pongo toda mi atención sobre el tema o problema y reflexiono hasta llegar a una conclusión satisfactoria."
+                android:textColor="@color/textPrimary"
+                android:textSize="16sp" />
+
+            <RadioGroup
+                android:id="@+id/rgQ9"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp">
+
+                <RadioButton style="@style/OptionChip" android:text="1\nMenos"/>
+                <RadioButton style="@style/OptionChip" android:text="2\nPoco"/>
+                <RadioButton style="@style/OptionChip" android:text="3\nMucho"/>
+                <RadioButton style="@style/OptionChip" android:text="4\nMás"/>
+
+                <Button
+                    android:id="@+id/btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_chip_asimilador"
+                    android:text="Siguiente Sección"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+            </RadioGroup>
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="24dp"/>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
